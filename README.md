@@ -102,14 +102,6 @@ Server=localhost,1433;Database=CompanyEmployees;User Id=sa;Password=YourStrong@P
 6. Clique em **"Options >>"** → **"Connection Properties"** → **"Network protocol"**: Selecione **"TCP/IP"**
 7. Clique em **"Connect"**
 
-#### Azure Data Studio (Recomendado)
-1. Baixe: https://aka.ms/azuredatastudio
-2. **Server**: `127.0.0.1,1433`
-3. **Authentication type**: SQL Login
-4. **User name**: `sa`
-5. **Password**: `YourStrong@Passw0rd`
-6. **Database**: `CompanyEmployees`
-7. Marque **"Trust server certificate"**
 
 #### Linha de Comando (Docker)
 ```bash
@@ -219,3 +211,5 @@ dotnet test
 - ✅ Employee não pode criar Leader ou Director
 - ✅ Leader não pode criar Director
 - ✅ Director pode criar qualquer nível
+
+### code by @macksonnn
