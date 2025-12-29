@@ -1,0 +1,34 @@
+# Ignore test projects
+tests/
+*.Tests.csproj
+
+# Ignore frontend
+frontend/
+
+# Ignore git
+.git/
+.gitignore
+
+# Ignore documentation
+*.md
+QUICKSTART.md
+PROJECT_STRUCTURE.md
+
+# Ignore scripts
+scripts/
+
+# Ignore IDE files
+.vs/
+.idea/
+*.user
+*.suo
+
+# Ignore build outputs
+bin/
+obj/
+*.dll
+*.pdb
+
+# Ignore logs
+*.log
+
